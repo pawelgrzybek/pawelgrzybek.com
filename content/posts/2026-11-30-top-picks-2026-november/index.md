@@ -1,17 +1,21 @@
 ---
 title: "Top picks — 2026 November"
-summary: ""
+summary: "Customisable select, WebKit's Adaptive Dark Mode, CSS resets, accordion icons, Ladybird alpha, Node.js SQLite, and The Soul Surfers funk and a lot more."
 ---
 
-Intro...
+When all your harnesses submit thousands of PRs a day, you iterate on ideas so quickly that the GitHub (if it doesn’t have downtime) pipeline cannot keep up. I’m still here, going slow, file by file, line by line. I’m not achieving as much, and I’m not as attractive of a member to join your startup with "AI" in the name. There is one thing I have that you don’t. I have fun!
+
+This is a bit of a parody paragraph that precisely describes the difference between my 9 to 5 job and all I do after hours. This year changed everything in software, and I still try to arrange all my thoughts about it into a solid opinion that I will be ready to share. I’m nowhere near that point. I’m tired, folks. What brings me joy is the personal project I work on, and I will be talking about it soon a lot more than you would like.
+
+OK, after winning the contest for the worst blog post intro, I would love to invite you to check out some links I prepared for you this month. A few good resources came out recently, and my reading list is still full of enqueued stuff that most likely I will share here in a month. Yeah, the music recommendation is also here, as every month. Enjoy!
 
 ---
 
 ## Album of the month
 
-Other than being amazing piece of music, I have a quite complicated story with that record! It is generally hard to get one, and if it is available in one of the local stores, it is very limited.
+Other than being an amazing piece of music, I have quite a complicated story with that record! It is generally hard to get one, and if it is available in one of the local stores, availability is very limited.
 
-I ordered my first copy from Juno, but it arrived damaged. Folks from Juno are good people, so in no time they sent me another copy. The new one was also damaged in a very similar way to the first one. Clearly, some faulty press batch. The third one arrived perfect, and I was so happy with it, and we kept on listening to this groovy funk a lot. Until my 3-year-old daughter decided to flip the record to the other side while the needle was still spinning on the record. As a result, she scratched the record very badly and broke one of my original Shure M44-7 needles. She is a golden kiddo, and she never destroys things for fun. It was an accident. Of course, I got a fourth copy of it, and I look after this one as if it was made of gold.
+I ordered my first copy from Juno, but it arrived damaged. The folks at Juno are good people, so in no time, they sent me another copy. The new one was also damaged in a very similar way to the first one. Clearly, a faulty pressing batch. The third one arrived in perfect condition, and I was so happy with it, and we kept on listening to this groovy funk a lot. Until my 3-year-old daughter decided to flip the record to the other side while the needle was still spinning on the record. As a result, she scratched the record very badly and broke one of my original Shure M44-7 needles. She is a golden kiddo, and she never destroys things for fun. It was an accident. Of course, I got a fourth copy of it, and I look after this one as if it were made of gold.
 
 This is the end of the story of ["Kold Funk #1" by The Soul Surfers](https://www.discogs.com/release/38130234-The-Soul-Surfers-Kold-Funk-1). So, so, so good funk!
 
@@ -57,4 +61,6 @@ Nothing on the web makes me happier than seeing good people doing good things fo
 
 Ladybird is not another browser based on an already existing engine. It is a brand-new engine, and the diversity that it brings to the browser space is good. I heard a lot of good things about it from people testing it out. The only thing that you want to be aware of is the [controversy behind the author](https://drewdevault.com/weird-guys/#kling).
 
-### [](<>)
+### ["Node.js 27.0.0-alpha.0.2.0 (Alpha)"](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0)
+
+I’m not as excited about the new Node.js releases anymore, but this one is a really good one with one outstanding feature that will change the Node.js ecosystem a lot. SQLite is not marked as stable. This is what competing (and dead at that point) JavaScript server-side toolchains offered years ago, and that was one of the main reasons why at some point I migrated away from Node.js. Really great addition.
