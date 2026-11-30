@@ -12,7 +12,7 @@
       "id": {{ .Permalink | jsonify }},
       "url": {{ .Permalink | jsonify }},
       "title": {{ .Title | plainify | jsonify}},
-      "content_text": {{ .Content  | jsonify }},
+      "content_html": {{ .Content | jsonify }},
       "date_published": {{ .Date | jsonify  }}
     }{{ if lt (add $index 1) $postCount }},{{ end }}{{- end }}
   ]
