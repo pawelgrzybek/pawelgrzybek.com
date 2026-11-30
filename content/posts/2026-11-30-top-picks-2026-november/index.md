@@ -3,11 +3,11 @@ title: "Top picks — 2026 November"
 summary: "Customisable select, WebKit's Adaptive Dark Mode, CSS resets, accordion icons, Ladybird alpha, Node.js SQLite, and The Soul Surfers funk and a lot more."
 ---
 
-When all your harnesses submit thousands of PRs a day, you iterate on ideas so quickly that the GitHub (if it doesn’t have downtime) pipeline cannot keep up. I’m still here, going slow, file by file, line by line. I’m not achieving as much, and I’m not as attractive of a member to join your startup with "AI" in the name. There is one thing I have that you don’t. I have fun!
+When all your harnesses submit thousands of PRs a day, you iterate on ideas so quickly that the GitHub pipeline (when it's not down) cannot keep up. I’m still here, going slow, file by file, line by line. I’m not achieving as much, and I'm not as attractive a hire for your startup with "AI" in the name. There is one thing I have that you don’t. I have fun!
 
-This is a bit of a parody paragraph that precisely describes the difference between my 9 to 5 job and all I do after hours. This year changed everything in software, and I still try to arrange all my thoughts about it into a solid opinion that I will be ready to share. I’m nowhere near that point. I’m tired, folks. What brings me joy is the personal project I work on, and I will be talking about it soon a lot more than you would like.
+This is a bit of a parody paragraph that precisely describes the difference between my 9-to-5 job and all I do after hours. This year changed everything in software, and I'm still trying to arrange my thoughts about it into a solid opinion that I will be ready to share. I’m nowhere near that point. I’m tired, folks. What brings me joy is the personal project I'm working on, and soon I'll be talking about it a lot more than you'd like.
 
-OK, after winning the contest for the worst blog post intro, I would love to invite you to check out some links I prepared for you this month. A few good resources came out recently, and my reading list is still full of enqueued stuff that most likely I will share here in a month. Yeah, the music recommendation is also here, as every month. Enjoy!
+OK, after winning the contest for the worst blog post intro, I would love to invite you to check out some links I prepared for you this month. A few good resources came out recently, and my reading list is still full of queued-up stuff I'll most likely share here next month. Yeah, the music recommendation is also here, as always. Enjoy!
 
 ---
 
@@ -15,7 +15,7 @@ OK, after winning the contest for the worst blog post intro, I would love to inv
 
 Other than being an amazing piece of music, I have quite a complicated story with that record! It is generally hard to get one, and if it is available in one of the local stores, availability is very limited.
 
-I ordered my first copy from Juno, but it arrived damaged. The folks at Juno are good people, so in no time, they sent me another copy. The new one was also damaged in a very similar way to the first one. Clearly, a faulty pressing batch. The third one arrived in perfect condition, and I was so happy with it, and we kept on listening to this groovy funk a lot. Until my 3-year-old daughter decided to flip the record to the other side while the needle was still spinning on the record. As a result, she scratched the record very badly and broke one of my original Shure M44-7 needles. She is a golden kiddo, and she never destroys things for fun. It was an accident. Of course, I got a fourth copy of it, and I look after this one as if it were made of gold.
+I ordered my first copy from Juno, but it arrived damaged. The folks at Juno are good people, so in no time, they sent me another copy. The new one was also damaged in a very similar way to the first one. Clearly, a faulty pressing batch. The third one arrived in perfect condition, and I was so happy with it, and we kept on listening to this groovy funk a lot. Until my 3-year-old daughter decided to flip the record to the other side while the record was still spinning. As a result, she scratched the record very badly and broke one of my original Shure M44-7 needles. She is a golden kiddo, and she never destroys things for fun. It was an accident. Of course, I got a fourth copy, and I look after this one as if it were made of gold.
 
 This is the end of the story of ["Kold Funk #1" by The Soul Surfers](https://www.discogs.com/release/38130234-The-Soul-Surfers-Kold-Funk-1). So, so, so good funk!
 
@@ -39,7 +39,7 @@ I’m not sure what to think about this new WebKit feature that auto-applies dar
 
 ### ["Accordion Icons: Which Work Best?" by Vitaly Friedman](https://www.smashingmagazine.com/2026/10/accordion-icons-which-work-best/)
 
-I love this kind of post and I miss them so much. In the age of AI, folks think only about big ideas and often forget that these little details are actually the main differentiator. Here, Vitaly presents the results of research into the icons used on accordions on the web. I would love to see more of the web like this.
+I love posts like this, and I miss them so much. In the age of AI, folks think only about big ideas and often forget that these little details are actually the main differentiator. Here, Vitaly presents the results of research into the icons used on accordions on the web. I would love to see more of the web like this.
 
 ### ["Taming Typography: Building a Modern CSS Reset" by Stu Robson](https://css-tricks.com/taming-typography-modern-css-reset/)
 
@@ -51,7 +51,7 @@ As a result of the Digital Markets Act (DMA) actions in 2024, Apple opened the d
 
 ### ["Browsers To Try If You’re Being Forced Off Arc" by Chris Coyier](https://blog.master.dev/browsers-to-try-if-youre-being-forced-off-arc/)
 
-I’m not an ex-Arc user, and I’m not really after a new browser. I like defaults and, despite some of its downsides, I like and use Safari. What I found interesting about this post by Chris, is how the browser space has changed in recent years. For years, if not decades, we have been living in a world with three dominant browsers: Chrome, Firefox and Safari. Some others also existed, but they were usually based on the engines from one of the big players. The space has shifted massively. For the last few years, I have been hearing about the new VSCode fork on a weekly basis, and now it looks like the browser space is the new target category for vibe coders. This post lists so many browsers that I have never heard about. Shocking!
+I’m not an ex-Arc user, and I’m not really after a new browser. I like defaults and, despite some of its downsides, I like and use Safari. What I found interesting about this post by Chris is how the browser space has changed in recent years. For years, if not decades, we have been living in a world with three dominant browsers: Chrome, Firefox and Safari. Some others also existed, but they were usually based on the engines from one of the big players. The space has shifted massively. For the last few years, I have been hearing about a new VSCode fork on a weekly basis, and now it looks like the browser space is the new target category for vibe coders. This post lists so many browsers that I have never heard of. Shocking!
 
 ### [Rebirth of the WDRL — a personal take on the web’s latest](https://wdrl.info/archive/314)
 
@@ -63,4 +63,8 @@ Ladybird is not another browser based on an already existing engine. It is a bra
 
 ### ["Node.js 27.0.0-alpha.0.2.0 (Alpha)"](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0)
 
-I’m not as excited about the new Node.js releases anymore, but this one is a really good one with one outstanding feature that will change the Node.js ecosystem a lot. SQLite is not marked as stable. This is what competing (and dead at that point) JavaScript server-side toolchains offered years ago, and that was one of the main reasons why at some point I migrated away from Node.js. Really great addition.
+I’m not as excited about the new Node.js releases anymore, but this one is a really good one with one outstanding feature that will change the Node.js ecosystem a lot. SQLite is now marked as stable. This is what competing (and dead at this point) JavaScript server-side toolchains offered years ago, and that was one of the main reasons why at some point I migrated away from Node.js. Really great addition.
+
+### ["The beauty of CSS mixins" by Patrick Brosset](https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/)
+
+In the last decade, CSS brought a lot of features that totally changed the way we write CSS. Custom properties (aka variables), container queries, nesting and plenty more. Mixins are another revolution that’s coming, and I can’t tell you how excited I am about this one. Patrick's explainer is amazing.
