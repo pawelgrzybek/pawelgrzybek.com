@@ -1,20 +1,20 @@
 <div class="wrapper wrapper--pagination">
   <div class="pagination">
-    {{ if eq .Paginator.HasPrev true }}
+    {{ with .Paginator.Prev }}
     <a
       class="btn"
-      href="{{ .Paginator.Prev.URL }}"
-      title="Go to page {{ .Paginator.Prev.PageNumber }}"
+      href="{{ .URL }}"
+      title="Go to page {{ .PageNumber }}"
     >
-      Page ({{ .Paginator.Prev.PageNumber }} / {{ .Paginator.TotalPages }})
+      Page ({{ .PageNumber }} / {{ .TotalPages }})
     </a>
-    {{ end }} {{ if eq .Paginator.HasNext true }}
+    {{ end }} {{ with .Paginator.Next }}
     <a
       class="btn"
-      href="{{ .Paginator.Next.URL }}"
-      title="Go to page {{ .Paginator.Next.PageNumber }}"
+      href="{{ .URL }}"
+      title="Go to page {{ .PageNumber }}"
     >
-      Page ({{ .Paginator.Next.PageNumber }} / {{ .Paginator.TotalPages }})
+      Page ({{ .PageNumber }} / {{ .TotalPages }})
     </a>
     {{ end }}
   </div>
