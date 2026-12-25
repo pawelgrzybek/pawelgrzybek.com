@@ -1,0 +1,12 @@
+{{- $data := dict -}}
+{{- $url := urls.JoinPath "https://api.webstatus.dev/v1/features" . -}}
+{{- with try (resources.GetRemote $url) -}}
+  {{- with .Err -}}
+    {{ warnf "🥑 Error: %s" . }}
+  {{- else with .Value -}}
+    {{- $data = . | transform.Unmarshal -}}
+  {{- else -}}
+    {{- warnf "🥑 Failed to fetch %s: %s" $url . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $data -}}

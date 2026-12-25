@@ -10,7 +10,7 @@
   const BUTTON_SHARE = document.querySelector(".js-share-button");
   const BUTTON_COPY = document.querySelector(".js-copy-button");
 
-  if ((!"share") in navigator) {
+  if (!("share" in navigator)) {
     BUTTON_SHARE.remove();
   }
 

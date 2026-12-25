@@ -1,21 +1,10 @@
-{{- $data := dict -}}
-{{- $baseurl := "https://api.webstatus.dev/v1/features/" -}}
-{{- $param := .Get "feature" -}}
-{{- $url := printf "%s/%s" $baseurl $param -}}
-{{- with try (resources.GetRemote $url) -}}
-  {{- with .Err -}}
-    {{ warnf "🥑 Error: %s" . }}
-  {{- else with .Value -}}
-    {{- $data = . | transform.Unmarshal -}}
-  {{- else -}}
-    {{- warnf "🥑 Failed to fetch %s: %s" $url . -}}
-  {{- end -}}
-{{- end -}}
+{{- $feature := .Get "feature" -}}
+{{- $data := partialCached "baseline-data.html" $feature $feature -}}
 
 <p>Baseline: <strong>{{ $data.name }}</strong> {{ if eq $data.baseline.status "limited" }}has limited availability{{ end }}{{ if eq $data.baseline.status "newly" }}is newly available{{ end }}{{ if eq $data.baseline.status "widely" }}is widely available{{ end }}</p>
 <ul>
-  <li>Google Chrome: {{ default "Not supported" $data.browser_implementations.chrome.version }}, {{ default "Not supported" (replace $data.browser_implementations.chrome.date "-" "." 2) }} </li>
-  <li>Microsoft Edge: {{ default "Not supported" $data.browser_implementations.edge.version }}, {{ default "Not supported" (replace $data.browser_implementations.edge.date "-" "." 2) }} </li>
-  <li>Firefox: {{ default "Not supported" $data.browser_implementations.firefox.version }}, {{ default "Not supported" (replace $data.browser_implementations.firefox.date "-" "." 2) }} </li>
-  <li>Safari: {{ default "Not supported" $data.browser_implementations.safari.version }}, {{ default "Not supported" (replace $data.browser_implementations.safari.date "-" "." 2) }} </li>
+  <li>Google Chrome: {{ default "Not supported" $data.browser_implementations.chrome.version }}, {{ with $data.browser_implementations.chrome.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }} </li>
+  <li>Microsoft Edge: {{ default "Not supported" $data.browser_implementations.edge.version }}, {{ with $data.browser_implementations.edge.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }} </li>
+  <li>Firefox: {{ default "Not supported" $data.browser_implementations.firefox.version }}, {{ with $data.browser_implementations.firefox.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }} </li>
+  <li>Safari: {{ default "Not supported" $data.browser_implementations.safari.version }}, {{ with $data.browser_implementations.safari.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }} </li>
 </ul>

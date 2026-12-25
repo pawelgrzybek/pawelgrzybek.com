@@ -1,16 +1,5 @@
-{{- $data := dict -}}
-{{- $baseurl := "https://api.webstatus.dev/v1/features/" -}}
-{{- $param := .Get "feature" -}}
-{{- $url := printf "%s/%s" $baseurl $param -}}
-{{- with try (resources.GetRemote $url) -}}
-  {{- with .Err -}}
-    {{ warnf "🥑 Error: %s" . }}
-  {{- else with .Value -}}
-    {{- $data = . | transform.Unmarshal -}}
-  {{- else -}}
-    {{- warnf "🥑 Failed to fetch %s: %s" $url . -}}
-  {{- end -}}
-{{- end -}}
+{{- $feature := .Get "feature" -}}
+{{- $data := partialCached "baseline-data.html" $feature $feature -}}
 
 <section class="baseline">
   <div class="baseline__top baseline__top--{{ $data.baseline.status }}">
@@ -86,25 +75,25 @@
       <span class="baseline__name">Google Chrome</span>
       <picture class="baseline__browser-logo"><source srcset="/baseline/chrome.avif" type="image/avif"><source srcset="/baseline/chrome.webp" type="image/webp"><img src="/baseline/chrome.png" alt="Google Chrome logo" loading="lazy" decoding="async" width="30" height="30"></picture>
       <span class="baseline__version">{{ default "Not supported" $data.browser_implementations.chrome.version }}</span>
-      <span class="baseline__release">{{ default "Not supported" (replace $data.browser_implementations.chrome.date "-" "." 2) }}</span>
+      <span class="baseline__release">{{ with $data.browser_implementations.chrome.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }}</span>
     </li>
     <li class="baseline__browser {{ if not $data.browser_implementations.edge }}baseline__browser--oops{{ end }}">
       <span class="baseline__name">Microsoft Edge</span>
       <picture class="baseline__browser-logo"><source srcset="/baseline/edge.avif" type="image/avif"><source srcset="/baseline/edge.webp" type="image/webp"><img src="/baseline/edge.png" alt="Microsoft Edge logo" loading="lazy" decoding="async" width="30" height="30"></picture>
       <span class="baseline__version">{{ default "Not supported" $data.browser_implementations.edge.version }}</span>
-      <span class="baseline__release">{{ default "Not supported" (replace $data.browser_implementations.edge.date "-" "." 2) }}</span>
+      <span class="baseline__release">{{ with $data.browser_implementations.edge.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }}</span>
     </li>
     <li class="baseline__browser {{ if not $data.browser_implementations.firefox }}baseline__browser--oops{{ end }}">
       <span class="baseline__name">Firefox</span>
       <picture class="baseline__browser-logo"><source srcset="/baseline/firefox.avif" type="image/avif"><source srcset="/baseline/firefox.webp" type="image/webp"><img src="/baseline/firefox.png" alt="Firefox logo" loading="lazy" decoding="async" width="30" height="30"></picture>
       <span class="baseline__version">{{ default "Not supported" $data.browser_implementations.firefox.version }}</span>
-      <span class="baseline__release">{{ default "Not supported" (replace $data.browser_implementations.firefox.date "-" "." 2) }}</span>
+      <span class="baseline__release">{{ with $data.browser_implementations.firefox.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }}</span>
     </li>
     <li class="baseline__browser {{ if not $data.browser_implementations.safari }}baseline__browser--oops{{ end }}">
       <span class="baseline__name">Safari</span>
       <picture class="baseline__browser-logo"><source srcset="/baseline/safari.avif" type="image/avif"><source srcset="/baseline/safari.webp" type="image/webp"><img src="/baseline/safari.png" alt="Safari logo" loading="lazy" decoding="async" width="30" height="30"></picture>
       <span class="baseline__version">{{ default "Not supported" $data.browser_implementations.safari.version }}</span>
-      <span class="baseline__release">{{ default "Not supported" (replace $data.browser_implementations.safari.date "-" "." 2) }}</span>
+      <span class="baseline__release">{{ with $data.browser_implementations.safari.date }}{{ time.Format "2 January 2006" . }}{{ else }}Not supported{{ end }}</span>
     </li>
   </ul>
 </section>

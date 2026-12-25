@@ -1,40 +1,6 @@
-{{- $destination := .Get "src" -}}
-{{- $extension := path.Ext $destination -}}
-{{- $image := .Page.Resources.Get $destination -}}
-{{- $imageDark := .Page.Resources.Get (replace $destination $extension (print "-dark" $extension)) -}}
 {{- $caption := .Get "caption" -}}
 {{- $size := .Get "size" -}}
-{{- $altText := .Get "alt" -}}
-
-{{- $formats := slice -}}
-{{- if in (slice ".jpg" ".jpeg" ".png") (lower $extension) -}}
-  {{- $formats = slice "avif" "webp" -}}
-{{- end -}}
 <figure data-size="{{- $size | default "medium" -}}">
-  <picture>
-    {{- with $image -}}
-      {{- range $format := $formats -}}
-      <source srcset="{{- ($image.Process $format).Permalink -}}" type="image/{{- $format -}}" {{ with $imageDark }}media="(prefers-color-scheme: light)" {{- end -}}>
-      {{- with $imageDark -}}
-      <source srcset="{{- (.Process $format).Permalink -}}" type="image/{{- $format -}}" media="(prefers-color-scheme: dark)">
-      {{- end -}}
-      {{- end -}}
-    {{- end -}}
-    {{- with $imageDark -}}
-    <source srcset="{{- .Permalink -}}" media="(prefers-color-scheme: dark)">
-    {{- end -}}
-  
-    {{- with $image -}}
-      <img
-        src="{{- .Permalink -}}"
-        alt="{{- $altText -}}"
-        loading="lazy"
-        decoding="async"
-        width="{{- .Width -}}"
-        height="{{- .Height -}}"
-      />
-    {{- end -}}
-  </picture>
-  
+  {{ partial "picture.html" (dict "page" .Page "src" (.Get "src") "alt" (.Get "alt")) }}
   {{- with $caption -}}<figcaption>{{ $caption }}</figcaption>{{- end -}}
 </figure>
