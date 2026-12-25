@@ -7,33 +7,37 @@
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ .Summary }}">
 
-  {{ "<!-- Safari tab bar -->" | safeHTML }}
+  {{- /* Safari tab bar */}}
   <meta name="color-scheme" content="light dark">
 
-  {{ "<!-- Open graph data -->" | safeHTML }}
+  {{- /* Open graph data */}}
   <meta property="og:site_name" content="{{ .Site.Title }}">
   <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}">
-  <meta property="og:url" content="{{ .Permalink | absURL }}">
+  <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:type" content="{{ if eq .Type "page" }}website{{ else }}article{{ end }}">
   <meta property="og:description" content="{{ .Summary }}">
-  <meta property="og:image" content="{{ if (and .Page.File (os.FileExists (path.Join "content" .Page.File.Dir "og.jpg" )) ) }}{{ urls.JoinPath .Page.Permalink "og.jpg" }}{{ else }}{{ urls.JoinPath .Site.BaseURL "og.jpg" }}{{ end }}">
+  <meta property="og:image" content="{{ with .Resources.Get "og.jpg" }}{{ .Permalink }}{{ else }}{{ "og.jpg" | absURL }}{{ end }}">
 
-  {{ "<!-- Fediverse -->" | safeHTML }}
+  {{- /* Fediverse */}}
   <meta name="fediverse:creator" content="@pawelgrzybek@mastodon.social" />
 
-  {{ "<!-- Standard Stuff -->" | safeHTML }}
-  <link rel="canonical" href="{{ .Permalink | absURL }}">
-  <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ .Site.BaseURL }}feed.xml" />
-  <link rel="alternate" type="application/feed+json" title="{{ .Site.Title }}" href="{{ .Site.BaseURL }}feed.json" />
+  {{- /* Standard Stuff */}}
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{- with site.Home.OutputFormats.Get "RSS" }}
+  <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}" />
+  {{- end }}
+  {{- with site.Home.OutputFormats.Get "JSON" }}
+  <link rel="alternate" type="application/feed+json" title="{{ site.Title }}" href="{{ .Permalink }}" />
+  {{- end }}
 
-  {{ "<!-- Favicons -->" | safeHTML }}
-  {{ "<!-- https://evilmartians.com/chronicles/how-to-favicon-in-2021-six-files-that-fit-most-needs -->" | safeHTML }}
-  <link rel="icon" href="/favicon.ico" sizes="32x32"><!-- 32×32 -->
-  <link rel="icon" href="/icon.svg" type="image/svg+xml"><!-- 16×16 -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png"><!-- 180×180 -->
+  {{- /* Favicons */}}
+  {{- /* https://evilmartians.com/chronicles/how-to-favicon-in-2021-six-files-that-fit-most-needs */}}
+  <link rel="icon" href="/favicon.ico" sizes="32x32">{{/* 32×32 */}}
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">{{/* 16×16 */}}
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">{{/* 180×180 */}}
   <link rel="manifest" href="/manifest.webmanifest">
 
-  {{ "<!-- Styles -->" | safeHTML }}
+  {{- /* Styles */}}
   {{ $opts := dict "minify" true "targetPath" "styles.css"   }}
   {{- with resources.Get "css/main.css" | css.Build $opts  -}}
       <link rel="stylesheet" href="{{ .RelPermalink }}">

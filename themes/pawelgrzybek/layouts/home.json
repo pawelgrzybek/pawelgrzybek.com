@@ -1,19 +1,23 @@
-{
-  "version": "https://jsonfeed.org/version/1.1",
-  "title": "{{ .Site.Title }}",
-  "home_page_url": "{{ .Site.BaseURL }}",
-  {{ with  .OutputFormats.Get "JSON" -}}"feed_url": "{{.Permalink}}",{{- end }}
-  "description": "{{ .Site.Params.description }}",
-  "items": [
-    {{- $posts := first 10 (site.GetPage "/posts").RegularPages }}
-    {{- $postCount := len $posts }}
-    {{- range $index, $element := $posts }}
-    { {{ $page := .}}
-      "id": {{ .Permalink | jsonify }},
-      "url": {{ .Permalink | jsonify }},
-      "title": {{ .Title | plainify | jsonify}},
-      "content_html": {{ .Content | jsonify }},
-      "date_published": {{ .Date | jsonify  }}
-    }{{ if lt (add $index 1) $postCount }},{{ end }}{{- end }}
-  ]
-}
+{{- $items := slice -}}
+{{- range first 10 (site.GetPage "/posts").RegularPages -}}
+  {{- $items = $items | append (dict
+    "id" .Permalink
+    "url" .Permalink
+    "title" (.Title | plainify)
+    "content_html" .Content
+    "date_published" .Date
+  ) -}}
+{{- end -}}
+
+{{- $feed := dict
+  "version" "https://jsonfeed.org/version/1.1"
+  "title" site.Title
+  "home_page_url" site.BaseURL
+  "description" site.Params.description
+  "items" $items
+-}}
+{{- with .OutputFormats.Get "JSON" -}}
+  {{- $feed = merge $feed (dict "feed_url" .Permalink) -}}
+{{- end -}}
+
+{{- $feed | jsonify (dict "indent" "  ") -}}
