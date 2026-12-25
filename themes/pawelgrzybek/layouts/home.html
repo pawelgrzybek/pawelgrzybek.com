@@ -7,7 +7,7 @@
  
     <h2 id="{{ anchorize "Recent blog posts" }}">Recent blog posts</h2>
     <ul class="archive">
-      {{ $posts := (where .Site.RegularPages "Section" "posts") }}
+      {{ $posts := (site.GetPage "/posts").RegularPages }}
 
       {{ range first 5 $posts }}
       <li class="archive__item">

@@ -6,7 +6,7 @@
       <h1>Error 404</h1>
       <p>The page you requested doesn't exist.</p>
 
-      {{ $posts := (where .Site.RegularPages "Section" "posts") }}
+      {{ $posts := (site.GetPage "/posts").RegularPages }}
       <a href="/posts" class="btn">Browse all posts ({{ len $posts }})</a>
     </div>
   </article>

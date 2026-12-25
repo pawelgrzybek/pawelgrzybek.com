@@ -7,13 +7,15 @@
       <h1>{{ .Title }}</h1>
       {{ .Content }}
 
+      {{- $postsByYear := .RegularPages.GroupByDate "2006" }}
+
       <ul>
-        {{- range (where .Site.RegularPages.ByDate.Reverse "Section" "posts").GroupByDate "2006" -}}
+        {{- range $postsByYear -}}
         <li><a href="#{{ .Key }}">{{ .Key }} ({{ len .Pages }} posts)</a></li>
         {{end}}
       </ul>
 
-      {{ range (where .Site.RegularPages.ByDate.Reverse "Section" "posts").GroupByDate "2006" }}
+      {{ range $postsByYear }}
         <h2 id="{{ .Key }}">{{ .Key }} ({{ len .Pages }} posts) <a href="#{{ .Key }}" class="anchor">#</a></h2>
         <ul class="archive">
           {{ range .Pages }}

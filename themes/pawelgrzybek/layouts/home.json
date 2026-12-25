@@ -5,7 +5,7 @@
   {{ with  .OutputFormats.Get "JSON" -}}"feed_url": "{{.Permalink}}",{{- end }}
   "description": "{{ .Site.Params.description }}",
   "items": [
-    {{- $posts := first 10 (where .Site.RegularPages "Section" "posts") }}
+    {{- $posts := first 10 (site.GetPage "/posts").RegularPages }}
     {{- $postCount := len $posts }}
     {{- range $index, $element := $posts }}
     { {{ $page := .}}
