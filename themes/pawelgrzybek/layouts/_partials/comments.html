@@ -12,7 +12,7 @@
             class="comments__author__photo"
           />
           {{ else }}
-          <div class="comments__author__photo" style="background-color: hsl({{ index (seq 360 | shuffle) 0 }}, 30%, 40%);">
+          <div class="comments__author__photo" style="background-color: hsl({{ mod (hash.FNV32a .name) 360 }}, 30%, 40%);">
             {{ substr .name 0 1 }}
           </div>
           {{ end }}

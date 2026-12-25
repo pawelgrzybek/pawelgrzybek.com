@@ -31,5 +31,12 @@
       width="{{- .Width -}}"
       height="{{- .Height -}}"
     />
+  {{- else -}}
+    <img
+      src="{{- $destination -}}"
+      alt="{{- $altText -}}"
+      loading="lazy"
+      decoding="async"
+    />
   {{- end -}}
 </picture>
