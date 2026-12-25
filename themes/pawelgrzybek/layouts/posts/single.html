@@ -4,7 +4,7 @@
 
     <article class="post js-post">
       <h1>{{ .Title }}</h1>
-      <p class="post__meta">Published: <time datetime="{{ dateFormat "2006-01-02" .Date }}">{{ dateFormat "2006.01.02" .Date }}</time> · {{ .ReadingTime }} {{ if (eq .ReadingTime 1) }}minute{{ else }}minutes{{ end }} read</p>
+      <p class="post__meta">Published on <time datetime="{{ dateFormat "2006-01-02" .Date }}">{{ dateFormat "2 January 2006" .Date }}</time> · {{ .ReadingTime }}-minute read</p>
 
       <div class="content">
         {{ .Content }}

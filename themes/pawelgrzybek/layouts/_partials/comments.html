@@ -19,7 +19,7 @@
           <div class="comments__author__data">
             <div class="comments__author__name">{{ .name }}</div>
             <div class="comments__author__metadata">
-              <time datetime="{{ substr .createdAt 0 10 | int | dateFormat "2006-01-02" }}">{{ substr .createdAt 0 10 | int | dateFormat "2006.01.02, 15:04" }}</time>,
+              <time datetime="{{ substr .createdAt 0 10 | int | dateFormat "2006-01-02T15:04" }}">{{ substr .createdAt 0 10 | int | dateFormat "2 January 2006 at 15:04" }}</time>,
               <a class="comments__hash" href="#comment-{{ .id }}">#{{ .id }}</a>
             </div>
           </div>
