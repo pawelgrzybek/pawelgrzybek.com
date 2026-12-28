@@ -11,7 +11,7 @@ Not to be too depressing, a few good things happened as well. I became an uncle 
 
 My family always comes first and everything I do, I do for my beautiful wife and our little girl. They are everything to me and I'm so glad that we stayed healthy and happy over the last year. Due to the shit going on around us, the shield surrounding our bubble just got thicker. I want to thank these two ladies for their support in all the crazy nonsense I constantly put them through. They are also the funniest people I know, and no matter what I'm going through, they are the ones who bring a wide smile to my face the moment I see them.
 
-{{< figure size="biggie" src="family.jpg" alt="My daughter and wife enjoying ice cream on Bournemouth beach" caption="We spent a few days in Bournemouth in August. Awesome place, but what I loved the most about this trip was the ice cream. The Oriental Ginger flavour by New Forest Ice Cream is the most delicious thing money can buy! My daughter is all about chocolate, and wifey is a classy vanilla kind of girl." >}}
+{{< figure size="biggie" src="family.jpg" alt="My daughter and wife enjoying ice cream on Alumn Chine beach" caption="We spent a few days around the Alumn Chine in August. Awesome place, but what I loved the most about this trip was the ice cream. The Oriental Ginger flavour by New Forest Ice Cream is the most delicious thing money can buy! My daughter is all about chocolate, and wifey is a classy vanilla kind of girl." >}}
 
 ## My people
 
