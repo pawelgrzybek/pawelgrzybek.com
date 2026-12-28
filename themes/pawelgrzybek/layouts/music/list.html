@@ -18,16 +18,21 @@
 
     <li class="music__item">
       <a href="{{ $url }}" class="music__link">
-        {{ with .Page.Resources.GetMatch "cover.jpg" }}
-        <img
-          class="music__cover"
-          src="{{ .Permalink }}"
-          alt="{{ $artist }} - {{ $title }}"
-          loading="lazy"
-          decoding="async"
-          width="600"
-          height="600"
-        />
+        {{ with $cover := .Page.Resources.GetMatch "cover.jpg" }}
+        <picture>
+          {{- range $format := slice "avif" "webp" }}
+          <source srcset="{{ ($cover.Process $format).Permalink }}" type="image/{{ $format }}">
+          {{- end }}
+          <img
+            class="music__cover"
+            src="{{ $cover.Permalink }}"
+            alt="{{ $artist }} - {{ $title }}"
+            loading="lazy"
+            decoding="async"
+            width="{{ $cover.Width }}"
+            height="{{ $cover.Height }}"
+          />
+        </picture>
         {{ else }}
         <div class="music__cover"></div>
         {{ end }}
