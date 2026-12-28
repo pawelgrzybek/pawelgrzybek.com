@@ -1,5 +1,5 @@
 ---
-title: "Look Back at 2025"
+title: "A look back at 2025"
 summary: "We are in Sri Lanka now. It's a good breather to reflect on the past year and continue the annual tradition of publishing a yearly recap."
 ---
 
