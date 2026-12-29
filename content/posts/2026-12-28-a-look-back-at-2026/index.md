@@ -62,3 +62,4 @@ I love writing these annual retrospective posts, but I also love reading them. H
 - ["2026 in review" by Cory Dransfeldt](https://www.coryd.dev/posts/2026/2026-in-review)
 - ["Never give up, never surrender!" by David Bushell](https://dbushell.com/2026/12/16/year-in-review/)
 - ["Wrapping up 2026" by Andy Bell](https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed)
+- ["2026" by Tyler Sticka](https://tylersticka.com/journal/2026/)
