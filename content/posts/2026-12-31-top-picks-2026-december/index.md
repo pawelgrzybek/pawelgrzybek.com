@@ -1,9 +1,17 @@
 ---
 title: "Top picks — 2026 December"
-summary: ""
+summary: "It was a very productive week for me. I finally released url.space after so many months of working on it. The music recommendation in this episode is also something special, and, as always, there are some top-quality links for my readers."
 ---
 
-Intro...
+It was a good and productive month. I'm going to skip talking about the December madness at the workplace, and all the Christmas preparation stuff. A lot of great web resources came out this past month. Just look at all these cool links I prepared for y'all. I also reached a huge milestone, which made this month pretty special for me.
+
+I finally released [url.space](https://url.space)! I'm a bookmarker type, and I have been collecting links important to me for the past two decades. There are just so, so, so many services to do precisely that, and I explained the reason for creating another one in the ["Why another bookmarking service?"](https://url.space/#about) section on the product website. I released it at the beginning of the month, and I'm absolutely blown away by the reception from the first users, and by the feedback, bug reports and feature requests that people share with me on a daily basis.
+
+{{< figure src="url.space.jpg" alt="A screenshot in light and dark mode of the url.space PWA on desktop and mobile next to each other." caption="A bookmarking service for people who love the web. Save, organise and share links. Open source, no ads, no tracking, no AI. Free for everyday use, unlimited for a small fee." size="biggie" >}}
+
+There are hundreds of active users on the service, but the most special moment for me arrived when I noticed that I’m no longer the most active user on my own product. I’m actually 15th in the activity ranking now, which is incredible considering how much I use it! If browser bookmarks are sufficient for you, this product is not for you, but if you have hundreds or thousands of links and you want to be able to browse them with ease, give [url.space](https://url.space) a go.
+
+Now to the links and, of course, the section that barely any geek cares about. Music recommendations. Go!
 
 ---
 
@@ -11,7 +19,7 @@ Intro...
 
 Since I discovered funk from Melbourne last year, I haven't been able to stop listening to Karate Boogaloo, Surprise Chef and the highlight of today's top picks, Let Your Hair Down. A few months before they released this album, they released a [7-inch with "Pingu's Anthem"](https://www.discogs.com/release/37697187-Let-Your-Hair-Down-Pingus-Anthem-Gronk) and holy damn, what a banger it is! I pre-ordered the whole album on Juno without knowing any other tracks on it, and that was a good bet. High chance that this is my favourite album released in 2026 and for certain the one I've spent the most time listening to. ["Let Your Hair Down" by Let Your Hair Down](https://www.discogs.com/release/39017852-Let-Your-Hair-Down-Let-Your-Hair-Down) is a gem! Also, what's going on with all these albums titled the same as the band? Is it some sort of trend that I'm not getting?
 
-![](letyourhairdown.jpg)
+![Me holding the album by Let Your Haird Down, and my records collection is blury in the backround.](letyourhairdown.jpg)
 
 {{< youtube -lIH-MIJLiA >}}
 
@@ -78,3 +86,9 @@ Kyle did a really great job reviewing these common security mistakes. This video
 ### [ChromaType by Paul Irish](https://paulirish.github.io/chromatype/)
 
 Paul Irish is a legend and I learned a lot from him. When I see him releasing something, I pay attention. When it comes to code highlighting, there are plenty of solutions: JS parsers, pre-building and surrounding chunks with spans, CSS highlight groups and probably some others. I have seen colour fonts before, but this one is like taking this feature to the next level. Due to a hard language limitation, this is a no-go for me on this blog, as I have a lot of shell, Rust and Go code here that this solution doesn't support yet. It is good to see some innovation in that space, especially when it comes from Paul Irish.
+
+### ["Zero to Squiggle with the Language Server Protocol" by TJ DeVries presented at SquiggleConf 2025](https://youtu.be/KznHfpBFx2w)
+
+This is a really informative intro to building an LSP. You most likely use the Language Server Protocol day in and day out if you ever open a modern text editor. It is the communication protocol between the programming language and your code editor that gives you "go to definition", "show incoming calls", code actions, refactoring suggestions, filling in missing imports and so on. A really well-explained primer on this technology by TJ DeVries, who is one of the core maintainers of Neovim and also a dude who implemented a big part of the LSP in this text editor.
+
+{{< youtube KznHfpBFx2w >}}
