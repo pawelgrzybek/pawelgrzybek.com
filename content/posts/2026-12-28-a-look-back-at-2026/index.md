@@ -63,3 +63,4 @@ I love writing these annual retrospective posts, but I also love reading them. H
 - ["Never give up, never surrender!" by David Bushell](https://dbushell.com/2026/12/16/year-in-review/)
 - ["Wrapping up 2026" by Andy Bell](https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed)
 - ["2026" by Tyler Sticka](https://tylersticka.com/journal/2026/)
+- ["2026 year-end blog review" by Nolan Lawson](https://nolanlawson.com/2026/12/29/2026-year-end-blog-review/)
