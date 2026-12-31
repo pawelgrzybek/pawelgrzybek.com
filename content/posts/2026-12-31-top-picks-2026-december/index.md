@@ -9,7 +9,7 @@ I finally released [url.space](https://url.space)! I'm a bookmarker type, and I 
 
 {{< figure src="url.space.jpg" alt="A screenshot in light and dark mode of the url.space PWA on desktop and mobile next to each other." caption="A bookmarking service for people who love the web. Save, organise and share links. Open source, no ads, no tracking, no AI. Free for everyday use, unlimited for a small fee." size="biggie" >}}
 
-There are hundreds of active users on the service, but the most special moment for me arrived when I noticed that I’m no longer the most active user on my own product. I’m actually 15th in the activity ranking now, which is incredible considering how much I use it! If browser bookmarks are sufficient for you, this product is not for you, but if you have hundreds or thousands of links and you want to be able to browse them with ease, give [url.space](https://url.space) a go.
+There are hundreds of active users on the service, I have first paying customers, but the most special moment for me arrived when I noticed that I’m no longer the most active user on my own product. I’m actually 15th in the activity ranking now, which is incredible considering how much I use it! If browser bookmarks are sufficient for you, this product is not for you, but if you have hundreds or thousands of links and you want to be able to browse them with ease, give [url.space](https://url.space) a go.
 
 Now to the links and, of course, the section that barely any geek cares about. Music recommendations. Go!
 
@@ -29,7 +29,7 @@ Since I discovered funk from Melbourne last year, I haven't been able to stop li
 
 ### [The RSS Universe](https://toolbox.rss.here.now/)
 
-I love RSS, and despite the "RSS is dead" claim floating around the internet, I think there is a lot to love about this simple technology. I cannot imagine a single day without my favourite NetNewsWire. I used to subscribe to hundreds of blogs, but also follow YouTube channels, GitHub releases and a bunch more. This website is a long collection of anything RSS-related. Readers, aggregators, generators, standards, tools, etc.
+I love RSS, and despite the "RSS is dead" claim floating around the internet, I think there is a lot to love about this simple technology. I cannot imagine a single day without my favourite NetNewsWire. I subscribe to hundreds of blogs, but also follow YouTube channels, GitHub releases and a bunch more. This website is a long collection of anything RSS-related. Readers, aggregators, generators, standards, tools, etc.
 
 ### [Go proposal tracker](https://go.antonz.org)
 
@@ -92,3 +92,7 @@ Paul Irish is a legend and I learned a lot from him. When I see him releasing so
 This is a really informative intro to building an LSP. You most likely use the Language Server Protocol day in and day out if you ever open a modern text editor. It is the communication protocol between the programming language and your code editor that gives you "go to definition", "show incoming calls", code actions, refactoring suggestions, filling in missing imports and so on. A really well-explained primer on this technology by TJ DeVries, who is one of the core maintainers of Neovim and also a dude who implemented a big part of the LSP in this text editor.
 
 {{< youtube KznHfpBFx2w >}}
+
+### ["RSS is the best social media network/platform/protocol, here's why" by Chrs56k](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+
+Never enough posts about the best technology ever, RSS. I’m a huge fan, as you can probably tell by the other items on this month’s list or by reading my recent ["Exclude shorts from YouTube RSS feeds"](/exclude-shorts-from-youtube-rss-feeds/). Other than the general advice of slowing down on big social media channels, the intro to this blog post was my favourite part. It’s about how we trapped ourselves in all these tools of liberation in the recent technology revolution.
