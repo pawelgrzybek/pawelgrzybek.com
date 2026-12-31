@@ -65,4 +65,4 @@ I love writing these annual retrospective posts, but I also love reading them. H
 - ["2026" by Tyler Sticka](https://tylersticka.com/journal/2026/)
 - ["2026 year-end blog review" by Nolan Lawson](https://nolanlawson.com/2026/12/29/2026-year-end-blog-review/)
 - ["My 2026 review" by Hidde de de Vries](https://hidde.blog/2026-review/)
-- ["Feeling The Pulse of Twenty Twenty-Six" by ]Declan Chidlow](https://vale.rocks/pulse/2026)
+- ["Feeling The Pulse of Twenty Twenty-Six" by Declan Chidlow](https://vale.rocks/pulse/2026)
