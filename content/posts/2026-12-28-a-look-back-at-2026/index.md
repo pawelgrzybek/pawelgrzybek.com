@@ -67,3 +67,4 @@ I love writing these annual retrospective posts, but I also love reading them. H
 - ["My 2026 review" by Hidde de de Vries](https://hidde.blog/2026-review/)
 - ["Feeling The Pulse of Twenty Twenty-Six" by Declan Chidlow](https://vale.rocks/pulse/2026)
 - ["My 2026" by Remy Sharp](https://remysharp.com/2026/12/31/my-2026)
+- ["2026 in review" by Rachel Andrew](https://rachelandrew.co.uk/archives/2027/01/01/2026-in-review/)
