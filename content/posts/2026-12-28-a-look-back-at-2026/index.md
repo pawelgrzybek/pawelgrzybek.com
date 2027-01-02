@@ -68,3 +68,5 @@ I love writing these annual retrospective posts, but I also love reading them. H
 - ["Feeling The Pulse of Twenty Twenty-Six" by Declan Chidlow](https://vale.rocks/pulse/2026)
 - ["My 2026" by Remy Sharp](https://remysharp.com/2026/12/31/my-2026)
 - ["2026 in review" by Rachel Andrew](https://rachelandrew.co.uk/archives/2027/01/01/2026-in-review/)
+- ["Byyyye, 2026" by Cassidy Williams](https://cassidoo.co/post/byyyye-2026/)
+- ["2026 Was A Year" by Chris O'Donnell](https://blog.odonnellweb.com/2026/2026-was-a-year)
